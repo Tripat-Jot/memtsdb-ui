@@ -1,0 +1,2 @@
+# Normalize text files for consistent line endings on GitHub
+* text=auto eol=lf

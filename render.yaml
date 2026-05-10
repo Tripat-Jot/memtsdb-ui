@@ -1,0 +1,8 @@
+# Render Static Site — connect this repo in the Render dashboard (Blueprint / New Static Site).
+# Production API URL is baked at build time from .env.production (VITE_API_BASE_URL).
+services:
+  - type: web
+    name: memtsdb-ui
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
